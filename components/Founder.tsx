@@ -8,14 +8,10 @@ export const Founder: React.FC = () => {
         {/* Profile Image with Professional Framing */}
         <div className="w-full lg:w-5/12 aspect-[4/5] bg-stone-100 relative overflow-hidden rounded-sm group">
           <img 
-            src="dr_preeti_jain.jpg" 
-            alt="Dr. Preeti Jain" 
+            src="/dr_preeti_jain.jpg" 
+            alt="Dr. Preeti Jain Photo" 
             className="object-cover w-full h-full grayscale hover:grayscale-0 transition-all duration-1000 ease-in-out scale-105 group-hover:scale-100"
             style={{ objectPosition: 'center 20%' }}
-            onError={(e) => {
-              // Fallback to a high-end professional placeholder if the file is missing
-              e.currentTarget.src = "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=1000&auto=format&fit=crop";
-            }}
           />
           <div className="absolute inset-0 border-[30px] border-white/5 pointer-events-none"></div>
           <div className="absolute bottom-8 left-8">
